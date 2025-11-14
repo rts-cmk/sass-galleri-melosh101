@@ -1,0 +1,11 @@
+// Example Sass variables and mixins to get you started
+$primary: #646cff;
+$accent: #61dafb;
+$bg-dark: #242424;
+$bg-light: #ffffff;
+$text-light: rgba(255, 255, 255, 0.87);
+$text-dark: #213547;
+
+@mixin focus-ring($color: $primary) {
+  outline: 4px auto $color;
+}
